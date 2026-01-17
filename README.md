@@ -20,6 +20,10 @@
 └── bs_roformer/         # 模型架构定义
 
 ```
+## ⬇️ 模型及配置文件下载
+
+[模型下载](https://huggingface.co/Eddycrack864/Music-Source-Separation-Training/blob/main/model_bs_roformer_ep_317_sdr_12.9755.ckpt)(huggingface)
+[配置文件下载](https://huggingface.co/Eddycrack864/Music-Source-Separation-Training/blob/main/model_bs_roformer_ep_317_sdr_12.9755.yaml)(huggingface)
 
 ## 🛠️ 环境要求 (Requirements)
 
